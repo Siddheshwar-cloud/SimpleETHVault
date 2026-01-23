@@ -9,7 +9,7 @@
 </div>
 
 <div align="center">
-  <h3>Master ETH transfers using the modern call method</h3>
+  <h3>Master ETH transfers using the modern call method</h3> 
   <p>Learn the industry-standard way to send and receive Ether safely</p>
   
   <br>
